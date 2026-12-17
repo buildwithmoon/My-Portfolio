@@ -1,6 +1,8 @@
 # Shawej Alam — Developer Portfolio
 
-A responsive portfolio website for Shawej Alam, developer and Data Science student at IIT Madras. Built with React and Vite.
+👋 Hi, I'm Shawej Alam (@buildwithmoon), a BS Data Science student at IIT Madras, developer, and AI & Automation enthusiast. I love turning ideas into practical software products and building tools that solve real workflow problems.
+
+A responsive portfolio website built with React and Vite, featuring selected work, skills, education, and contact links.
 
 ## Run locally
 
